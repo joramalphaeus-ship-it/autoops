@@ -1,0 +1,6 @@
+{
+  "name": "AutoOps Hub v1",
+  "description": "An autonomous SaaS hub for infrastructure operations monitoring and execution limit controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
